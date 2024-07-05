@@ -6,7 +6,7 @@ Wenn der HAL9000 in keiner aktiven Sprach-Interaktion ist, wird er erstmal das '
 
 Jetzt aber von Anfang an (einer Sprach-basierten Interaktion)...
 
-# Sprach-Aktivierung ("wake-word" im englischen)
+# Sprach-Aktivierung ("wake-word" in Englisch)
 Das Wake-Word ist "OK, HAL". Die installierte Wake-Word-Software (openwakeword) hat eine sehr gut false-positive Quote, aber das bringt dann eine nur-ganz-brauchbare false-negative Quote mit sich - es kann also sein, dass du das Wake-Word ab und zu wiederholt sagen musst. Alternativ kann die Sprach-Interaktion auch über das Menü gestartet werden: es sollte der zweite Menü-Eintrag sein ("Sprachkommando"), wenn du mit dem Kontroll-Drehknopf (das sollte der physisch linke Drehknopf sein). Durch die Aktivierung der Sprach-Interaktion wird von der 'idle'-Anzeige (Uhrzeit) auf eine Anzeige mit animierten wabernden roten "Auge" gewechselt.
 
 # Sprachkommandos
@@ -16,27 +16,29 @@ Die vor-installierte Konfiguration (aus diesem Repository) kommt mit einigen Dem
 
 ## Kommando-Gruppe: Datum/Uhrzeit
 - **HAL soll die aktuelle Uhrzeit sagen**
-  - What time is it?
-  - What's the time?
-  - How late is it?
+  - Wie spät ist es?
+  - Wieviel Uhr haben wir?
+  - Wie viel Uhr haben wir?
 - **HAL soll das aktuelle Datum sagen**
-  - What date is today?
-  - What day is today?
-  - What is todays date?
+  - Welcher Tag ist heute?
+  - Welchen Tag haben wir?
+  - Welches Datum ist heute?
+  - Welches Datum haben wir?
 
 ## Kommando-Gruppe: Erinnerung
 - **Let HAL remind you in a number of minutes**
-  - Set a timer for `<X>` minutes
+  - Erinnere mich in `<X>` Minuten
+  - Mach eine erinnerung für in `<X>` Minuten
 
 ## Kommando-Gruppe: System runterfahren/neustarten
 - **Linux runterfahren**
-  - Turn yourself off
-  - Power off
-  - Shut down
-  - Shutdown
+  - Schalt dich aus
+  - Ausschalten
+  - Runter fahren
+  - Runterfahren
 - **Linux neustarten**
-  - Restart yourself
-  - Reboot
+  - Starte dich neu
+  - Neustart
 
 # Sprach-Kommandos ändern
 **`<TODO>`**
