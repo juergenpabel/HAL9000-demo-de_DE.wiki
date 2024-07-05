@@ -1,6 +1,6 @@
-# Keine Verbindung zum Host
+# No connection to host
 
-## Context
+## Kontext
 Der Mikrokontroller (mit dem Display) kann keine Datenverbindung zum Host (Linux) herstellen. Die Firmware auf dem Mikrokontroller wartet nach dem Startvorgang (Animationen werden angezeigt) 10 Sekunden und zeigt dann diese Fehlermeldung, wenn keine Datenverbindung aufgebaut wurde.
 
 ## Mögliche Ursachen
